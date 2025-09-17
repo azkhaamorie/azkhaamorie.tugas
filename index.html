@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 2px;
+            background-color: rgb(154, 154, 154);
+            width: 100%;
+            box-sizing: border-box;
+            font-size: 150%;
+            
+        }
+
+        .name {
+            margin: 0;
+            margin-left: 20px;
+        }
+
+        .navbar a {
+            text-decoration: none;
+            font-weight: bold;
+            color: rgb(0, 0, 0);
+            margin-right: 20px;
+        }
+
+        .navbar:hover {
+            transform: scale(1.1);
+            transition: 0.5s ease-in-out;
+        }
+
+        main {
+            padding: 100px;
+            margin-bottom: 100px;
+        }
+
+        main h3 {
+            text-align: center;
+        }
+
+        .judul {
+            text-align: center;
+            font-size: 220%;
+        }
+
+        .judul:hover {
+            transform: scale(1.2);
+            transition: 0.5s ease;
+        }
+
+        .manifesto {
+            font-size: 170%;
+            margin-left: 50px;
+            margin-right: 50px;
+        }
+
+        .produk {
+            background-color: rgb(72, 100, 124);
+            color: rgb(255, 255, 255);
+            padding: 100px;
+        }
+
+        .produk h2 {
+            text-align: center;
+            font-size: 220%;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            gap: 20px;
+        }
+
+        .card {
+            background-color: rgb(229, 229, 229);
+            color: black;
+            padding: 60px 20px;
+            border-radius: 12px;
+            box-sizing: border-box;
+            width: 100%;
+            text-align: center;
+        }
+
+        .card:hover {
+            transform: scale(1.1);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.5);
+            transition: 0.5s ease;
+            background-color: rgb(117, 156, 228);
+            color: aliceblue;
+        }
+
+        .card p {
+            margin-left: 25px;
+            margin-right: 25px;
+        }
+
+    </style>
+</head>
+<body>
+    <header>
+        <div class="name">
+            <h3>kopishop.</h3>
+        </div>
+        <div class="navbar">
+            <a href="login.html">Login</a>
+        </div>
+    </header>
+
+    <main>
+        <div class="judul">
+            <h1>kopishop.</h1>
+        </div>
+        <div class="manifesto">
+            <p> &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Di sudut kecil Kesawan, tepatnya di Medan Kesawan No. B241, kami hadir bukan hanya sebagai tempat ngopi—tapi sebagai ruang yang menerima semua.
+
+                Kami percaya bahwa setiap orang punya cerita.
+                Dan setiap cerita layak didengarkan.
+
+                Kopi kami adalah undangan—bukan sekadar minuman.
+                Undangan untuk berhenti sejenak,
+                untuk berbagi tawa, keresahan, atau sekadar diam bersama.
+
+                Kami menciptakan ruang ini agar conversation bisa tumbuh jadi koneksi.
+                Tanpa batas, tanpa syarat.
+
+                Tempat kami kecil, tapi hangat.
+                Dan selalu ada tempat untukmu di sini.
+
+                Selamat datang. Duduklah. Cerita bisa dimulai dari secangkir kopi.</p>
+                <div class="alamat">
+                    <h3>Jl. Kesawan, No B34A, Medan.</h3>
+                </div>
+        </div>
+    </main>
+
+    <div class="produk">
+        <h2>Our Coffee</h2>
+        <div class="cards">
+            <div class="card">
+                <h3>Butterscotch Latte</h3>
+                <p>Kopi susu rasa butterscoth ini bikin comfort saat kita mau santai sejenak</p>
+            </div>
+            <div class="card">
+                <h3>Palm Sugar Machiatto</h3>
+                <p>Ketika kopi ketemu gula aren, mereka gak debat—mereka nyatu.</p>
+            </div>
+            <div class="card">
+                <h3>Spannish Latte</h3>
+                <p>Manis, creamy, dan langsung bikin kamu lupa mantan.
+                    Bukan dari Spanyol.</p>
+            </div>
+            <div class="card">
+                <h3>Americano</h3>
+                <p>Pahit. Jujur. Gak neko-neko.
+                    Kayak kenyataan, tapi dalam bentuk cair dan bisa ditelan.</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
